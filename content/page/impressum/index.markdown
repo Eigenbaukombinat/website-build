@@ -25,4 +25,6 @@ Anschrift wie oben
 
 [Aktuelle Beitragsordnung](/wp-content/uploads/2024/01/Beitragsordnung_2023-01-31.pdf) (Januar 2024)
 
+[Datenschutzerklärung](/datenschutz)
+
 Vereinsregister: Amtsgericht Stendal, VR 3085

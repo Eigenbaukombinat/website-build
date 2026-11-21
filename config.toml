@@ -191,6 +191,12 @@ unsafe= true
     url = "impressum/"
     weight = 9
     parent = "uberuns"
+[[languages.en.menu.main]]
+    name = "Privacy Policy"
+    url = "datenschutz/"
+    weight = 10
+    parent = "uberuns"
+
 
 
 #
@@ -345,6 +351,11 @@ unsafe= true
     name = "Impressum"
     url = "impressum/"
     weight = 9
+    parent = "uberuns"
+[[menu.main]]
+    name = "Datenschutzerklärung"
+    url = "datenschtz/"
+    weight = 10
     parent = "uberuns"
 
 # Search index for lunr.js

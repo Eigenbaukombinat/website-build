@@ -25,4 +25,6 @@ inscription as above
 
 [Scale of contributions ("Beitragsordnung")](/wp-content/uploads/2024/01/Beitragsordnung_2023-01-31.pdf) (Januar 2024)
 
+[Privacy Policy ("Datenschutzerklärung)](/datenschutz)
+
 Vereinsregister: Amtsgericht Stendal, VR 3085

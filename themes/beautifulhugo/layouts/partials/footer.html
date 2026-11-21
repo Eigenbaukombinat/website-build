@@ -49,6 +49,8 @@
             &nbsp;&bull;&nbsp;
             <a href="{{ "" | absLangURL }}">{{ .Site.Title }}</a>
           {{ end }}
+          &nbsp;&bull;&nbsp;
+          <a href="{{ "datenschutz/" | relLangURL }}">{{ if eq .Lang "en" }}Privacy Policy{{ else }}Datenschutzerklärung{{ end }}</a>
         </p>
         <!-- Please don't remove this, keep my open source work credited :) -->
         <p class="credits theme-by text-muted">
