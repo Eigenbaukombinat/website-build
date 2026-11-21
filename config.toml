@@ -354,7 +354,7 @@ unsafe= true
     parent = "uberuns"
 [[menu.main]]
     name = "Datenschutzerklärung"
-    url = "datenschtz/"
+    url = "datenschutz/"
     weight = 10
     parent = "uberuns"
 
