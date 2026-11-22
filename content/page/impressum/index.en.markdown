@@ -15,8 +15,9 @@ Landsberger Straße 3
 represented by the individual representatives of the Board:
 
 * Christopher Thum
-* Frank Schulz
 * Moritz Bergander
+* Jasmin Thum
+* Sebastian Drobe
 
 inscription as above 
 [kontakt@eigenbaukombinat.de](mailto:kontakt@eigenbaukombinat.de)

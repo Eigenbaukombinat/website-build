@@ -15,8 +15,9 @@ Landsberger Straße 3
 Vertreten durch die einzeln vertretungsberechtigten Mitglieder des Vorstands:
 
 * Christopher Thum
-* Frank Schulz
 * Moritz Bergander
+* Jasmin Thum
+* Sebastian Drobe
 
 Anschrift wie oben  
 [kontakt@eigenbaukombinat.de](mailto:kontakt@eigenbaukombinat.de)
