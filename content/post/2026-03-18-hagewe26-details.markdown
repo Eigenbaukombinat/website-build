@@ -61,7 +61,7 @@ Zur Unterstützung der Unterkunftssuche hier eine unverbindliche Liste:
   * Ibis - https://www.hrg-hotels.com/ibis-styles/halle
   * Niu (Riebeckplatz) - https://the.niu.de/hotels/deutschland/halle
   * Dorint Charlottenhof - https://hotel-halle-saale.dorint.com/de/
-  * Hostel im Medizinerviertel - https://hostel-im-medizinerviertel-halle.hotel-mix.de/
+  * Hostel im Medizinerviertel - https://hostel-im-medizinerviertel-halle.ohhotel.de/
   * Pension Dessauer Hof - https://dessauer-hof.de/
   * Hostel Forsterstraße - https://www.monteurzimmer.de/gaestezimmer/06112-halle-saale-67050f68d0
   * Airbnb (Landsberger Straße) - https://www.airbnb.de/halle-saale-germany/stays
