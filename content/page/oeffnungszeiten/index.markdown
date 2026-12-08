@@ -19,7 +19,7 @@ Neben **spontanen** Öffnungszeiten gibt es seit 09/2023 **feste** Öffnungszeit
 * jeden Donnerstag 16 - 22Uhr
 * jeden Freitag 16 - 22 Uhr
 
-Kurzfristige Änderungen oder geplante zusätzliche Zeiten werden häufig im [Matrix-Chatserver](/unser-neuer-chat-und-nachrichtenserver/) kommuniziert. 
+Kurzfristige Änderungen oder geplante zusätzliche Zeiten werden häufig im [Matrix-Chatserver](/matrix/) kommuniziert.
 
 __Für Mitglieder und Gäste:__
 
