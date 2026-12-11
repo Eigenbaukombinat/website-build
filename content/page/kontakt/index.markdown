@@ -7,7 +7,7 @@ type: page
 url: /kontakt/
 ---
 
-Falls du eine tolle Projektidee hast, oder Hilfe für dein laufendes Projekt suchst, kannst du dich im Matrix-User-Chat unter matrix.eigenbaukombinat.de melden. Details dazu findest du im [zugehörigen Blogbeitrag](/unser-neuer-chat-und-nachrichtenserver/).
+Falls du eine tolle Projektidee hast, oder Hilfe für dein laufendes Projekt suchst, kannst du dich im Matrix-User-Chat unter matrix.eigenbaukombinat.de melden. Details dazu findest du auf unserer [Matrix-Seite](/matrix/).
 
 Hier geht’s zu unserer [Telegram-Gruppe](https://t.me/ebk_halle).
 
